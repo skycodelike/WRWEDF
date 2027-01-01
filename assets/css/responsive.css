@@ -1,0 +1,416 @@
+/* =========================================================
+   WRWEDF - GLOBAL RESPONSIVE STYLESHEET
+   Preserves 100% of desktop look while adapting all pages
+   to laptops, tablets, and mobile phones.
+   ========================================================= */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img, video, pre, code {
+    max-width: 100%;
+}
+
+/* =========================================
+   HEADER & MOBILE DROPDOWN MENU
+   ========================================= */
+.mobile-menu-toggle {
+    display: none;
+    background: transparent;
+    border: 1.5px solid #a8a1a1;
+    color: #ffffff;
+    font-size: 1.5rem;
+    padding: 4px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 12px;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.mobile-menu-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: #00e0ff;
+}
+
+@media (max-width: 900px) {
+    .header-contener {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        font-size: 1.15rem;
+        padding: 10px 16px;
+    }
+
+    .mobile-menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .header-sht-word,
+    .header-about_blog {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        margin: 0;
+        padding: 6px 0;
+        background-color: #3d3f4a;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .header-contener.nav-open .header-sht-word,
+    .header-contener.nav-open .header-about_blog {
+        display: flex;
+    }
+
+    .header-list {
+        width: 100%;
+        text-align: center;
+        margin: 0;
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .header-list:hover {
+        background-color: rgba(0, 224, 255, 0.12);
+        color: #00e0ff;
+    }
+}
+
+/* =========================================
+   INDEX.HTML - HERO, SHORT NAV & 4 CARDS
+   ========================================= */
+@media (max-width: 1100px) {
+    .hero {
+        height: auto;
+        min-height: 16rem;
+        justify-content: center;
+        padding: 40px 20px;
+    }
+
+    .hero-content {
+        margin-right: 0;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-text_main {
+        margin-right: 0;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.1rem, 5.5vw, 3.5rem);
+    }
+
+    .hero-text {
+        padding-top: 0;
+        margin-top: 8px;
+        font-size: clamp(1rem, 2.5vw, 1.2rem);
+    }
+
+    .card-contaner {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .card-contaner_element {
+        width: 45%;
+        height: 18rem;
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .short-navtion {
+        margin: 1.5rem 1rem;
+        text-align: center;
+    }
+
+    .short-nav-btn {
+        margin: 0.5rem;
+        font-size: 1.5rem;
+        padding: 10px 22px;
+    }
+
+    .card-contaner {
+        margin: 1rem;
+        padding: 15px;
+        gap: 16px;
+    }
+
+    .card-contaner_element {
+        width: 100%;
+        height: 11rem;
+        font-size: 1.8rem;
+    }
+}
+
+/* =========================================
+   HCJ DEMO & CODE BOXES (INDEX, BUTTON, EFFECT, ETC.)
+   ========================================= */
+@media (max-width: 1024px) {
+    .HCJ {
+        padding: 1rem;
+    }
+
+    .HCJ-container-code {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .code-box {
+        width: 100%;
+        max-width: 100%;
+        height: 360px;
+        margin: 10px 0;
+    }
+
+    .code-box-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .code {
+        font-size: 0.9rem;
+        padding: 14px;
+    }
+}
+
+/* Hero Carousel (index.html & herosection.html) */
+@media (max-width: 768px) {
+    .HCJSS01-code-demo-hero {
+        padding: 40px 10px;
+    }
+
+    .HCJSS01-code-demo-hero h1 {
+        font-size: 2.1rem;
+        margin-bottom: 25px;
+    }
+
+    .HCJSS01-code-demo-carousel {
+        width: 94%;
+    }
+
+    .HCJSS01-code-demo-viewport {
+        padding: 16px;
+    }
+
+    .HCJSS01-code-demo-card {
+        min-width: 12rem;
+        height: 250px;
+        font-size: 1.6rem;
+    }
+
+    .HCJSS01-code-demo-nav {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .HCJSS01-code-demo-left {
+        left: -12px;
+    }
+
+    .HCJSS01-code-demo-right {
+        right: -12px;
+    }
+}
+
+/* =========================================
+   API LEARNING PAGE (apilearing.html)
+   ========================================= */
+@media (max-width: 768px) {
+    .api-hero {
+        padding: 60px 16px;
+    }
+
+    .api-hero::before {
+        width: 100%;
+        height: 300px;
+    }
+
+    .api-hero-content h1 {
+        font-size: 28px;
+    }
+
+    .api-hero-content p {
+        font-size: 15px;
+    }
+
+    .header-api,
+    .HCJA11-header-api {
+        font-size: 1.8rem;
+        padding: 20px 10px;
+    }
+
+    .api-section,
+    .HCJA11-api-section {
+        padding: 30px 15px;
+        gap: 24px;
+    }
+
+    .HCJA9-container,
+    .HCJA9-code-box,
+    .HCJA11-container {
+        width: 100%;
+        max-width: 420px;
+        padding: 20px;
+    }
+
+    .HCJA9-container img {
+        height: 240px;
+    }
+
+    #HCJA11-animeImage {
+        width: 220px;
+        height: 220px;
+    }
+
+    .HCJA9-code {
+        font-size: 1rem;
+        padding: 14px;
+    }
+}
+
+/* =========================================
+   COMPONENT DEMOS (HEADER, FOOTER, EFFECT, LOGIN)
+   ========================================= */
+@media (max-width: 768px) {
+    /* Header demos */
+    .HCJh02-demo-header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 20px;
+        text-align: center;
+    }
+
+    .HCJh02-demo-nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .HCJh02-demo-nav a {
+        margin-left: 0;
+    }
+
+    .HCJh03-demo-nav {
+        flex-wrap: wrap;
+        gap: 16px;
+        padding: 0 10px;
+    }
+
+    /* Footer demos */
+    .HCJ5-demo-footer {
+        padding: 40px 20px 20px;
+    }
+
+    /* Effect demos (bounce text) */
+    .HCJ13-demo-text {
+        font-size: 26px;
+    }
+
+    .bounce-text-HCJ14 span {
+        font-size: clamp(24px, 7vw, 48px);
+    }
+
+    /* Login demo */
+    .HCJ6-demo-login-container {
+        width: 100%;
+        max-width: 350px;
+        padding: 28px 20px;
+    }
+}
+
+/* =========================================
+   ABOUT, BLOGS & WORKING HERO PAGES
+   ========================================= */
+@media (max-width: 768px) {
+    .about-hero,
+    .blog-hero,
+    .working-hero {
+        padding: 50px 16px;
+    }
+
+    .about-hero h1,
+    .blog-hero h1,
+    .working-hero h1,
+    .working-hero-content h1 {
+        font-size: 28px;
+    }
+
+    .working-hero::before {
+        width: 100%;
+    }
+
+    /* Prevent horizontal scrollbar flash from reveal-left/right */
+    .reveal-left {
+        transform: translateX(-30px);
+    }
+
+    .reveal-right {
+        transform: translateX(30px);
+    }
+
+    /* Blog article pre/code blocks */
+    .text-blog-card pre {
+        overflow-x: auto;
+        background: #1a1a1a;
+        padding: 12px;
+        border-radius: 8px;
+        font-size: 0.85rem;
+    }
+}
+
+/* =========================================
+   SHARED SITE FOOTER (components/footer.html)
+   ========================================= */
+@media (max-width: 900px) {
+    footer {
+        margin-top: 40px;
+    }
+
+    .footer-container {
+        padding: 40px 0;
+        gap: 30px;
+    }
+
+    .footer-logo {
+        padding-top: 0;
+        width: 100%;
+    }
+
+    .footer-logo a {
+        font-size: 3.2rem;
+    }
+
+    .idea-counter h1 {
+        font-size: 4.5rem;
+    }
+}
+
+@media (max-width: 540px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+
+    .footer-logo a {
+        font-size: 2.5rem;
+    }
+
+    .footer-nav-main a {
+        font-size: 1.15rem;
+    }
+
+    .idea-counter h1 {
+        font-size: 3.8rem;
+    }
+}

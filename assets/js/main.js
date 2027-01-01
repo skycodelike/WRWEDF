@@ -1,6 +1,19 @@
 /* =========================
    Component Loader
 ========================= */
+(function loadResponsiveAssets() {
+    const isSubFolder = window.location.pathname.includes("/pages/") || window.location.pathname.includes("/components/");
+    const prefix = isSubFolder ? "../assets/" : "assets/";
+    const css = document.createElement("link");
+    css.rel = "stylesheet";
+    css.href = prefix + "css/responsive.css";
+    document.head.appendChild(css);
+    const js = document.createElement("script");
+    js.src = prefix + "js/responsive.js";
+    js.defer = true;
+    document.body.appendChild(js);
+})();
+
 
 function loadComponent(id, path) {
     fetch(path)
